@@ -68,6 +68,7 @@ Spencer Hochberg, 2026-12-01 (dictated; filler "like" dropped).
 - [`results-compiled.json`](results/results-compiled.json), [`results-compiled-prime.json`](results/results-compiled-prime.json): the Lean-written weights run on every input.
 - [`results-digit-read.json`](results/results-digit-read.json): the digits read from each model's own activity.
 - [`results-swap-check.json`](results/results-swap-check.json): the swap check, pair by pair.
+- [`code/`](code/): the experiment scripts. [`results/`](results/): every result file.
 - [`lean/`](lean/): the proofs. [`raw/`](raw/): the runs as they came off the machine, with checksums.
 - [`notes/RECORD.md`](notes/RECORD.md): the full lab record, every run in order.
 
