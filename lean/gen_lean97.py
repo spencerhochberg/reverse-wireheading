@@ -23,7 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 from crafted97 import NETS, G0, G1, SEL, P, forward
 
-LEAN = "/Users/spencer/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean"
+LEAN = os.environ.get("LEAN", "lean")  # Lean 4 v4.36.0
 OUT = os.path.join(HERE, "CraftedNet97.lean")
 CHUNK = 1000
 

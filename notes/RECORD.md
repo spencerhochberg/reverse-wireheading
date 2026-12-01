@@ -613,28 +613,6 @@ In plain words: this time the cheat sheet was really glued inside each machine a
 working out afterwards what it would have done. It fixed the same mistakes, give or take three coin-flip questions per
 machine. Gluing it in the wrong spot fixed almost nothing.
 
-## Automatic offsite push, 2026-12-01 (`offsite_push.sh`)
-
-Spencer: "build the automatic 5 minute push"; "GitHub seems like a great place to put everything". A launchd job on the
-Mac Studio (`com.spencer.wire-offsite-push`, every 300 s, no model) copies the Dell's result files (.json .log .sh .py
-under 5 MB) into `raw/dell/<folder>/`, writes `SHA256SUMS`, and lands them on GitHub main with `tools/land.py` when
-anything changed. It never deletes. It unloads itself after 2026-12-15 or when `~/.claude-garden/wire-offsite/stop`
-exists. `offsite_push.sh status` shows the last pass and last push; the log is `~/.claude-garden/wire-offsite/push.log`.
-
-Checked: the job's own second pass landed 58 files (commit d37a70a2f9f9) with nobody running it by hand.
-
-Limits: a pass that pushes took 3.5 minutes (the repo's commit checks), so a new file reaches GitHub within about 5 to
-9 minutes of being written, not always under 5. It covers the Dell folder `wire-test-20261130`; a new run folder is
-added through `WIRE_OFFSITE_DIRS` in the script. The 48 MB weight file is not copied (Lean rebuilds it). Write-ups and
-the Garden page are still landed by the chat.
-
-Postmortem, first pass refused: the first automatic pass copied the files and the commit was refused, because the
-repo requires every launchd job to have an entry in `operations/system-map/declared.json`. System property: the
-installer loaded the job before its entry existed. Fixed: entry added (commit 1c971f11dd84); the next pass pushed.
-
-In plain words: every five minutes a small helper copies the test results from the big computer to GitHub by itself,
-so a power cut at the house loses nothing that has been written down.
-
 ## The swap check, pair by pair, 2026-12-01 (`results-swap-check.json`)
 
 The open question: both nets printed the same two swap-check values (0.9733 toward composite, 0.9533 toward prime).
