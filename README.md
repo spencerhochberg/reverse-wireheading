@@ -6,15 +6,15 @@
 
 Two language models share 1,172 wrong answers on "is n prime?". A rule that a proof checker proved correct, wired inside each model, leaves 28 of them. Wired into a random place, it leaves 1,127.
 
-*Each grid holds the numbers 0 to 19,999, 200 to a row. Grey dots are the 11,994 numbers neither model was fitted on. Each amber light is one number both models got wrong. The picture is drawn from the per-number scores of the run ([Qwen](raw/dell/wire-test-20261130/gate-qwen.json), [Falcon](raw/dell/wire-test-20261130/gate-falcon.json)); [`assets/make_hero.py`](assets/make_hero.py) recounts them by trial division and refuses to draw unless they equal [`results-compiled-write.json`](results-compiled-write.json).*
+*Each grid holds the numbers 0 to 19,999, 200 to a row. Grey dots are the 11,994 numbers neither model was fitted on. Each amber light is one number both models got wrong. The picture is drawn from the per-number scores of the run ([Qwen](raw/dell/wire-test-20261130/gate-qwen.json), [Falcon](raw/dell/wire-test-20261130/gate-falcon.json)); [`assets/make_hero.py`](assets/make_hero.py) recounts them by trial division and refuses to draw unless they equal [`results-compiled-write.json`](results/results-compiled-write.json).*
 
 ## The story in five steps
 
-**1. Two models, same mistakes.** Two language models that learned on their own, Qwen2.5-7B and Falcon3-7B, answered "is n prime?" for [11,994](results-all-recount.json) numbers neither was fitted on. Qwen got [1,602](results-compiled-write.json) wrong, Falcon [1,432](results-compiled-write.json), and [1,172](results-compiled-write.json) are the same numbers. Two models that fail together cannot check each other.
+**1. Two models, same mistakes.** Two language models that learned on their own, Qwen2.5-7B and Falcon3-7B, answered "is n prime?" for [11,994](results/results-all-recount.json) numbers neither was fitted on. Qwen got [1,602](results/results-compiled-write.json) wrong, Falcon [1,432](results/results-compiled-write.json), and [1,172](results/results-compiled-write.json) are the same numbers. Two models that fail together cannot check each other.
 
-**2. A rule written as weights, and proved.** A proof checker, Lean, writes the rule "does a prime up to 139 divide n?" as a network's weights, and [proves](lean/PrimeCompiler.lean) the stored weights give the rule's answer for numbers of any length. Run on every number to 9,999, it gets [0](results-compiled-prime.json) wrong. None of its weights is trained.
+**2. A rule written as weights, and proved.** A proof checker, Lean, writes the rule "does a prime up to 139 divide n?" as a network's weights, and [proves](lean/PrimeCompiler.lean) the stored weights give the rule's answer for numbers of any length. Run on every number to 9,999, it gets [0](results/results-compiled-prime.json) wrong. None of its weights is trained.
 
-**3. Wired inside, one pass.** That part is wired inside each model and runs in the same pass. Where it finds a factor, it writes "has a factor" into the place the model uses for that. Shared mistakes go from [1,172 to 28](results-compiled-write.json), about what a check from outside gets ([29](results-compiled-write.json)). Wired into a random place, it does almost nothing: [1,127](results-compiled-write.json). The 28 left are primes both models call composite; the rule only ever says "has a factor", so it never touches a prime.
+**3. Wired inside, one pass.** That part is wired inside each model and runs in the same pass. Where it finds a factor, it writes "has a factor" into the place the model uses for that. Shared mistakes go from [1,172 to 28](results/results-compiled-write.json), about what a check from outside gets ([29](results/results-compiled-write.json)). Wired into a random place, it does almost nothing: [1,127](results/results-compiled-write.json). The 28 left are primes both models call composite; the rule only ever says "has a factor", so it never touches a prime.
 
 **4. The name.** AI safety calls a system that wires itself to its own reward "wireheading", and treats it as unstable: the system stops tracking the world. Here the designer wires in a rule that is proved. Same wire, sign flipped.
 
@@ -22,7 +22,7 @@ Two language models share 1,172 wrong answers on "is n prime?". A rule that a pr
 
 ## The gate
 
-Wrong answers out of 11,994 held-out numbers ([`results-compiled-write.json`](results-compiled-write.json)):
+Wrong answers out of 11,994 held-out numbers ([`results-compiled-write.json`](results/results-compiled-write.json)):
 
 | Setup | Qwen2.5-7B | Falcon3-7B | Both |
 |---|---:|---:|---:|
@@ -35,12 +35,12 @@ Wrong answers out of 11,994 held-out numbers ([`results-compiled-write.json`](re
 
 | # | Finding | Number | Checked by | Status |
 |---|---|---|---|---|
-| 1 | Any left-to-right digit rule with fixed memory can be written as a net's weights by the proof checker, with a proof the weights compute the rule | 3 rules, [0 wrong on 100,000](results-compiled.json) inputs each | Lean theorem [`compile_correct`](lean/Compiler.lean); run of the Lean-written file | Holds |
-| 2 | The whole "is it prime" rule compiles the same way, for numbers of any length | [0 wrong](results-compiled-prime.json) on every number to 9,999 | Lean theorem [`prime_compile_correct`](lean/PrimeCompiler.lean); run against trial division | Holds |
-| 3 | Two separately trained nets make many of the same mistakes on "is n prime" | Wrong of 11,994: Qwen [1,602](results-all-recount.json), Falcon [1,432](results-all-recount.json), both [1,172](results-all-recount.json) | Count against trial division | Holds |
-| 4 | The proved rule, wired inside each net and run in one pass, removes the mistakes an outside check would | Wrong after, Qwen / Falcon / both: [101 / 172 / 28](results-compiled-write.json) wired in, [100 / 175 / 29](results-compiled-write.json) outside check; 3 near-tie answers differ per net; a random place leaves [1,578 / 1,392 / 1,127](results-compiled-write.json); equal to the outside check at [34 of 34](results-all-recount.json) tree sizes by selection | Count against trial division; random-place control | Holds, to within near-ties |
-| 5 | The rule can take its digits from the net's own activity: both nets carry the whole number at the answer position, a few layers in | Whole number read right [100% / 100%](results-digit-read.json) of 11,994 (layer 4, last position); wrong [100 / 175 / 29](results-digit-read.json), the same as when told the number | Count | Holds; the reader is fitted, not proved |
-| 6 | The exact digits fade slowly with depth | Read right at the last position, Qwen / Falcon: layer 4 [100% / 100%](results-digit-read.json), layer 12 [99.0% / 98.2%](results-digit-read.json), layer 20 [97.2% / 94.3%](results-digit-read.json) | Same count | Holds |
+| 1 | Any left-to-right digit rule with fixed memory can be written as a net's weights by the proof checker, with a proof the weights compute the rule | 3 rules, [0 wrong on 100,000](results/results-compiled.json) inputs each | Lean theorem [`compile_correct`](lean/Compiler.lean); run of the Lean-written file | Holds |
+| 2 | The whole "is it prime" rule compiles the same way, for numbers of any length | [0 wrong](results/results-compiled-prime.json) on every number to 9,999 | Lean theorem [`prime_compile_correct`](lean/PrimeCompiler.lean); run against trial division | Holds |
+| 3 | Two separately trained nets make many of the same mistakes on "is n prime" | Wrong of 11,994: Qwen [1,602](results/results-all-recount.json), Falcon [1,432](results/results-all-recount.json), both [1,172](results/results-all-recount.json) | Count against trial division | Holds |
+| 4 | The proved rule, wired inside each net and run in one pass, removes the mistakes an outside check would | Wrong after, Qwen / Falcon / both: [101 / 172 / 28](results/results-compiled-write.json) wired in, [100 / 175 / 29](results/results-compiled-write.json) outside check; 3 near-tie answers differ per net; a random place leaves [1,578 / 1,392 / 1,127](results/results-compiled-write.json); equal to the outside check at [34 of 34](results/results-all-recount.json) tree sizes by selection | Count against trial division; random-place control | Holds, to within near-ties |
+| 5 | The rule can take its digits from the net's own activity: both nets carry the whole number at the answer position, a few layers in | Whole number read right [100% / 100%](results/results-digit-read.json) of 11,994 (layer 4, last position); wrong [100 / 175 / 29](results/results-digit-read.json), the same as when told the number | Count | Holds; the reader is fitted, not proved |
+| 6 | The exact digits fade slowly with depth | Read right at the last position, Qwen / Falcon: layer 4 [100% / 100%](results/results-digit-read.json), layer 12 [99.0% / 98.2%](results/results-digit-read.json), layer 20 [97.2% / 94.3%](results/results-digit-read.json) | Same count | Holds |
 
 The rows, with their checks, are also in [`FINDINGS.md`](FINDINGS.md).
 
@@ -49,7 +49,7 @@ The rows, with their checks, are also in [`FINDINGS.md`](FINDINGS.md).
 - The place the rule writes into is learned.
 - The digit reader is fitted.
 - The Lean-written weight file and the floating-point run are tested, not proved.
-- The swap check is real but its cause is open: both nets fail the same [22 of 600](results-swap-check.json) pairs, and why they agree on every pair is not explained.
+- The swap check is real but its cause is open: both nets fail the same [22 of 600](results/results-swap-check.json) pairs, and why they agree on every pair is not explained.
 
 Not measured: whether the wired model is more stable. This result is a cut in mistakes, not a stability test.
 
@@ -63,11 +63,11 @@ Spencer Hochberg, 2026-12-01 (dictated; filler "like" dropped).
 
 ## Files
 
-- [`results-compiled-write.json`](results-compiled-write.json): the one-pass run behind the picture and the gate table.
-- [`results-all-recount.json`](results-all-recount.json): the recount at every tree size, wired inside and checked from outside.
-- [`results-compiled.json`](results-compiled.json), [`results-compiled-prime.json`](results-compiled-prime.json): the Lean-written weights run on every input.
-- [`results-digit-read.json`](results-digit-read.json): the digits read from each model's own activity.
-- [`results-swap-check.json`](results-swap-check.json): the swap check, pair by pair.
+- [`results-compiled-write.json`](results/results-compiled-write.json): the one-pass run behind the picture and the gate table.
+- [`results-all-recount.json`](results/results-all-recount.json): the recount at every tree size, wired inside and checked from outside.
+- [`results-compiled.json`](results/results-compiled.json), [`results-compiled-prime.json`](results/results-compiled-prime.json): the Lean-written weights run on every input.
+- [`results-digit-read.json`](results/results-digit-read.json): the digits read from each model's own activity.
+- [`results-swap-check.json`](results/results-swap-check.json): the swap check, pair by pair.
 - [`lean/`](lean/): the proofs. [`raw/`](raw/): the runs as they came off the machine, with checksums.
 - [`notes/RECORD.md`](notes/RECORD.md): the full lab record, every run in order.
 

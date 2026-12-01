@@ -5,7 +5,7 @@
 
 Reads raw/dell/wire-test-20261130/gate-qwen.json and gate-falcon.json (margin > 0 is the net saying "composite"),
 recounts the mistakes both nets share by trial division, and refuses to draw unless the counts equal
-results-compiled-write.json: 1,172 before, 28 with the proved rule wired in, 1,127 wired into a random place.
+results/results-compiled-write.json: 1,172 before, 28 with the proved rule wired in, 1,127 wired into a random place.
 Every lit dot is one of those numbers. The animation is CSS keyframes inside the SVG (it plays in an <img>).
 Standard library only.
 """
@@ -53,7 +53,7 @@ def fmt(n):
 def main():
     q = json.loads((RAW / 'gate-qwen.json').read_text())
     f = json.loads((RAW / 'gate-falcon.json').read_text())
-    res = json.loads((ROOT / 'results-compiled-write.json').read_text())
+    res = json.loads((ROOT / 'results' / 'results-compiled-write.json').read_text())
     assert q['n'] == f['n'] and len(q['n']) == res['held_out_numbers'] == 11994
     before = both_wrong(q, f, 'margin_before')
     wired = both_wrong(q, f, 'margin_compiled_gate')
