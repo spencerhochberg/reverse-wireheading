@@ -1,0 +1,45 @@
+{
+ "weights_file_bytes": 2487345,
+ "weights_file_sha256": "681758ec2519553d2164c477cf34e94cceb09573d04d11237e498c7216948533",
+ "weights_written_by": "lean --run lean/Compiler.lean",
+ "digits": 5,
+ "strings_checked": 100000,
+ "trained_weights": 0,
+ "rules": {
+  "divisible by 7": {
+   "states": 7,
+   "weights": 1687,
+   "mismatches": 0,
+   "true_on": 14286
+  },
+  "two equal neighboring digits": {
+   "states": 12,
+   "weights": 4092,
+   "mismatches": 0,
+   "true_on": 34390
+  },
+  "card checksum (Luhn) valid": {
+   "states": 200,
+   "weights": 820200,
+   "mismatches": 0,
+   "true_on": 10000
+  }
+ },
+ "seconds": 3.3,
+ "control_one_weight_changed_mismatches": {
+  "divisible by 7": 3113,
+  "two equal neighboring digits": 3439,
+  "card checksum (Luhn) valid": 1054
+ },
+ "control": "W2 entry for (start state, digit 0) set to 0",
+ "lean": {
+  "file": "lean/Compiler.lean",
+  "theorem": "compile_correct",
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "exit": 0,
+  "seconds": 5
+ }
+}

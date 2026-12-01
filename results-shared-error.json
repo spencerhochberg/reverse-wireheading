@@ -1,0 +1,76 @@
+{
+ "tiles": 19999,
+ "q_wrong": 2621,
+ "f_wrong": 2335,
+ "both_wrong": 1909,
+ "expected_if_independent": 306.02,
+ "reproduces_record": true,
+ "stratified_by_class_x_band": {
+  "strata": 31,
+  "expected": 1362.7,
+  "observed_over_expected": 1.4
+ },
+ "stratified_by_smallest_factor_x_band": {
+  "strata": 243,
+  "expected": 1785.6,
+  "observed_over_expected": 1.07
+ },
+ "by_what_decides_the_tile": {
+  "prime": {
+   "tiles": 2262,
+   "q_wrong": 170,
+   "f_wrong": 278,
+   "both_wrong": 53,
+   "expected_if_independent": 20.9
+  },
+  "subtree_2357": {
+   "tiles": 15424,
+   "q_wrong": 613,
+   "f_wrong": 512,
+   "both_wrong": 466,
+   "expected_if_independent": 20.3
+  },
+  "composite_spf_11plus": {
+   "tiles": 2313,
+   "q_wrong": 1838,
+   "f_wrong": 1545,
+   "both_wrong": 1390,
+   "expected_if_independent": 1227.7
+  }
+ },
+ "subtree_shared_by_node": {
+  "D2": 0,
+  "D3": 0,
+  "D5": 0,
+  "D7": 466
+ },
+ "third_rock_on_n_below_10000": {
+  "shared_wrong": 654,
+  "refuted_by_crafted_net": 174,
+  "left_open": 480,
+  "examples_refuted": [
+   8197,
+   8239,
+   8393,
+   8477,
+   8519,
+   8533,
+   8561,
+   8659,
+   8687,
+   8729
+  ],
+  "examples_open": [
+   8201,
+   8207,
+   8213,
+   8261,
+   8279,
+   8299,
+   8339,
+   8341,
+   8347,
+   8369
+  ]
+ }
+}

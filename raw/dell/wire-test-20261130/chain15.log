@@ -1,0 +1,3 @@
+02:19 swap7-qwen try 1 start: card used by others 6144 MiB, shared 301 MiB, cap 0.61
+02:27 swap7-qwen exit 0, shared 300 MiB
+02:27 swap7-falcon try 1 start: card used by others 6144 MiB, shared 300 MiB, cap 0.61

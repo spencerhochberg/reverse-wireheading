@@ -1,0 +1,36 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/255 [00:00<?, ?it/s]Loading weights:   0%|          | 1/255 [00:00<01:53,  2.23it/s]Loading weights:   1%|          | 2/255 [00:00<01:19,  3.20it/s]Loading weights:   2%|▏         | 6/255 [00:00<00:23, 10.58it/s]Loading weights:   6%|▌         | 15/255 [00:00<00:08, 27.46it/s]Loading weights:   9%|▉         | 24/255 [00:01<00:05, 40.32it/s]Loading weights:  13%|█▎        | 33/255 [00:01<00:04, 49.89it/s]Loading weights:  16%|█▋        | 42/255 [00:01<00:03, 55.47it/s]Loading weights:  20%|█▉        | 50/255 [00:01<00:03, 61.17it/s]Loading weights:  23%|██▎       | 59/255 [00:01<00:03, 62.31it/s]Loading weights:  26%|██▋       | 67/255 [00:01<00:02, 65.11it/s]Loading weights:  29%|██▉       | 74/255 [00:01<00:02, 66.36it/s]Loading weights:  32%|███▏      | 81/255 [00:01<00:02, 64.60it/s]Loading weights:  35%|███▍      | 88/255 [00:01<00:02, 63.89it/s]Loading weights:  38%|███▊      | 96/255 [00:02<00:02, 64.89it/s]Loading weights:  41%|████      | 105/255 [00:02<00:02, 69.23it/s]Loading weights:  45%|████▍     | 114/255 [00:02<00:01, 73.15it/s]Loading weights:  48%|████▊     | 123/255 [00:02<00:01, 74.36it/s]Loading weights:  52%|█████▏    | 132/255 [00:02<00:01, 74.76it/s]Loading weights:  55%|█████▌    | 141/255 [00:02<00:01, 75.53it/s]Loading weights:  59%|█████▉    | 150/255 [00:02<00:01, 75.78it/s]Loading weights:  62%|██████▏   | 159/255 [00:02<00:01, 75.98it/s]Loading weights:  66%|██████▌   | 168/255 [00:02<00:01, 77.49it/s]Loading weights:  69%|██████▉   | 177/255 [00:03<00:01, 76.88it/s]Loading weights:  73%|███████▎  | 185/255 [00:03<00:01, 62.46it/s]Loading weights:  75%|███████▌  | 192/255 [00:03<00:00, 63.39it/s]Loading weights:  78%|███████▊  | 199/255 [00:03<00:01, 45.74it/s]Loading weights:  80%|████████  | 205/255 [00:03<00:01, 35.45it/s]Loading weights:  83%|████████▎ | 211/255 [00:04<00:01, 38.95it/s]Loading weights:  85%|████████▍ | 216/255 [00:04<00:01, 33.86it/s]Loading weights:  87%|████████▋ | 222/255 [00:04<00:00, 37.85it/s]Loading weights:  91%|█████████ | 231/255 [00:04<00:00, 47.93it/s]Loading weights:  94%|█████████▎| 239/255 [00:04<00:00, 47.35it/s]Loading weights:  96%|█████████▌| 245/255 [00:04<00:00, 49.57it/s]Loading weights:  98%|█████████▊| 251/255 [00:05<00:00, 40.01it/s]Loading weights: 100%|██████████| 255/255 [00:05<00:00, 50.65it/s]
+caching batch 0 of 312 0.5
+caching batch 50 of 312 17.2
+caching batch 100 of 312 31.7
+caching batch 150 of 312 46.7
+caching batch 200 of 312 64.4
+caching batch 250 of 312 80.0
+caching batch 300 of 312 96.5
+cached torch.Size([19989, 3072]) 99.9
+place learned 0.2465 0.0927 203.6
+card memory MiB: in use 14861 reserved 16666 cap 0.61
+every-number passes done 330.1
+gated batch 0 of 249 331.2
+gated batch 25 of 249 337.2
+gated batch 50 of 249 343.2
+gated batch 75 of 249 349.2
+gated batch 100 of 249 355.4
+gated batch 125 of 249 364.1
+gated batch 150 of 249 370.3
+gated batch 175 of 249 376.6
+gated batch 200 of 249 382.9
+gated batch 225 of 249 389.1
+gated batch 0 of 249 397.8
+gated batch 25 of 249 403.8
+gated batch 50 of 249 409.9
+gated batch 75 of 249 415.8
+gated batch 100 of 249 422.0
+gated batch 125 of 249 430.6
+gated batch 150 of 249 436.8
+gated batch 175 of 249 443.0
+gated batch 200 of 249 449.3
+gated batch 225 of 249 455.6
+compiled gate written 34 nodes, fires on 10588 464.0
+swap check {'to_composite': 0.9733, 'to_prime': 0.9533}
+done 467.2

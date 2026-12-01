@@ -1,0 +1,7 @@
+00:59 read2-falcon try 1 start: card used by others 17901 MiB, shared 12174 MiB, cap 0.42
+01:01 read2-falcon exit 0, shared 223 MiB
+01:01 gate-qwen try 1 start: card used by others 5891 MiB, shared 223 MiB, cap 0.61
+01:09 gate-qwen exit 0, shared 299 MiB
+01:09 gate-falcon try 1 start: card used by others 6083 MiB, shared 299 MiB, cap 0.61
+01:17 gate-falcon exit 0, shared 299 MiB
+all done

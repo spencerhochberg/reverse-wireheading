@@ -1,0 +1,364 @@
+{
+ "numbers": 19999,
+ "range": [
+  2,
+  20000
+ ],
+ "primes_in_tree": 34,
+ "rows": [
+  {
+   "tree_up_to": 0,
+   "fires_on": 0,
+   "q_wrong": 2621,
+   "f_wrong": 2335,
+   "both_wrong": 1909,
+   "both_below_10000": 654,
+   "both_from_10000": 1255,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 2,
+   "fires_on": 9999,
+   "q_wrong": 2621,
+   "f_wrong": 2332,
+   "both_wrong": 1909,
+   "both_below_10000": 654,
+   "both_from_10000": 1255,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 3,
+   "fires_on": 13331,
+   "q_wrong": 2614,
+   "f_wrong": 2326,
+   "both_wrong": 1909,
+   "both_below_10000": 654,
+   "both_from_10000": 1255,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 5,
+   "fires_on": 14663,
+   "q_wrong": 2611,
+   "f_wrong": 2324,
+   "both_wrong": 1909,
+   "both_below_10000": 654,
+   "both_from_10000": 1255,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 7,
+   "fires_on": 15424,
+   "q_wrong": 2008,
+   "f_wrong": 1823,
+   "both_wrong": 1443,
+   "both_below_10000": 480,
+   "both_from_10000": 963,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 11,
+   "fires_on": 15838,
+   "q_wrong": 1698,
+   "f_wrong": 1562,
+   "both_wrong": 1204,
+   "both_below_10000": 399,
+   "both_from_10000": 805,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 13,
+   "fires_on": 16157,
+   "q_wrong": 1444,
+   "f_wrong": 1347,
+   "both_wrong": 1005,
+   "both_below_10000": 323,
+   "both_from_10000": 682,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 17,
+   "fires_on": 16380,
+   "q_wrong": 1276,
+   "f_wrong": 1211,
+   "both_wrong": 885,
+   "both_below_10000": 281,
+   "both_from_10000": 604,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 19,
+   "fires_on": 16568,
+   "q_wrong": 1134,
+   "f_wrong": 1094,
+   "both_wrong": 784,
+   "both_below_10000": 246,
+   "both_from_10000": 538,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 23,
+   "fires_on": 16715,
+   "q_wrong": 1022,
+   "f_wrong": 1004,
+   "both_wrong": 704,
+   "both_below_10000": 218,
+   "both_from_10000": 486,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 29,
+   "fires_on": 16830,
+   "q_wrong": 934,
+   "f_wrong": 924,
+   "both_wrong": 637,
+   "both_below_10000": 194,
+   "both_from_10000": 443,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 31,
+   "fires_on": 16937,
+   "q_wrong": 842,
+   "f_wrong": 853,
+   "both_wrong": 570,
+   "both_below_10000": 168,
+   "both_from_10000": 402,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 37,
+   "fires_on": 17025,
+   "q_wrong": 775,
+   "f_wrong": 795,
+   "both_wrong": 523,
+   "both_below_10000": 150,
+   "both_from_10000": 373,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 41,
+   "fires_on": 17106,
+   "q_wrong": 708,
+   "f_wrong": 742,
+   "both_wrong": 475,
+   "both_below_10000": 129,
+   "both_from_10000": 346,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 43,
+   "fires_on": 17183,
+   "q_wrong": 643,
+   "f_wrong": 688,
+   "both_wrong": 428,
+   "both_below_10000": 109,
+   "both_from_10000": 319,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 47,
+   "fires_on": 17251,
+   "q_wrong": 583,
+   "f_wrong": 640,
+   "both_wrong": 385,
+   "both_below_10000": 93,
+   "both_from_10000": 292,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 53,
+   "fires_on": 17310,
+   "q_wrong": 535,
+   "f_wrong": 598,
+   "both_wrong": 347,
+   "both_below_10000": 80,
+   "both_from_10000": 267,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 59,
+   "fires_on": 17362,
+   "q_wrong": 490,
+   "f_wrong": 562,
+   "both_wrong": 311,
+   "both_below_10000": 66,
+   "both_from_10000": 245,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 61,
+   "fires_on": 17411,
+   "q_wrong": 447,
+   "f_wrong": 518,
+   "both_wrong": 271,
+   "both_below_10000": 52,
+   "both_from_10000": 219,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 67,
+   "fires_on": 17455,
+   "q_wrong": 412,
+   "f_wrong": 486,
+   "both_wrong": 243,
+   "both_below_10000": 42,
+   "both_from_10000": 201,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 71,
+   "fires_on": 17496,
+   "q_wrong": 377,
+   "f_wrong": 458,
+   "both_wrong": 218,
+   "both_below_10000": 34,
+   "both_from_10000": 184,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 73,
+   "fires_on": 17534,
+   "q_wrong": 347,
+   "f_wrong": 429,
+   "both_wrong": 194,
+   "both_below_10000": 27,
+   "both_from_10000": 167,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 79,
+   "fires_on": 17567,
+   "q_wrong": 318,
+   "f_wrong": 404,
+   "both_wrong": 172,
+   "both_below_10000": 21,
+   "both_from_10000": 151,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 83,
+   "fires_on": 17597,
+   "q_wrong": 291,
+   "f_wrong": 383,
+   "both_wrong": 151,
+   "both_below_10000": 17,
+   "both_from_10000": 134,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 89,
+   "fires_on": 17622,
+   "q_wrong": 269,
+   "f_wrong": 364,
+   "both_wrong": 132,
+   "both_below_10000": 15,
+   "both_from_10000": 117,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 97,
+   "fires_on": 17644,
+   "q_wrong": 250,
+   "f_wrong": 349,
+   "both_wrong": 118,
+   "both_below_10000": 14,
+   "both_from_10000": 104,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 101,
+   "fires_on": 17664,
+   "q_wrong": 231,
+   "f_wrong": 331,
+   "both_wrong": 100,
+   "both_below_10000": 14,
+   "both_from_10000": 86,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 103,
+   "fires_on": 17682,
+   "q_wrong": 215,
+   "f_wrong": 316,
+   "both_wrong": 86,
+   "both_below_10000": 14,
+   "both_from_10000": 72,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 107,
+   "fires_on": 17697,
+   "q_wrong": 203,
+   "f_wrong": 305,
+   "both_wrong": 77,
+   "both_below_10000": 14,
+   "both_from_10000": 63,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 109,
+   "fires_on": 17711,
+   "q_wrong": 190,
+   "f_wrong": 295,
+   "both_wrong": 67,
+   "both_below_10000": 14,
+   "both_from_10000": 53,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 113,
+   "fires_on": 17722,
+   "q_wrong": 180,
+   "f_wrong": 286,
+   "both_wrong": 58,
+   "both_below_10000": 14,
+   "both_from_10000": 44,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 127,
+   "fires_on": 17729,
+   "q_wrong": 174,
+   "f_wrong": 281,
+   "both_wrong": 54,
+   "both_below_10000": 14,
+   "both_from_10000": 40,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 131,
+   "fires_on": 17734,
+   "q_wrong": 172,
+   "f_wrong": 279,
+   "both_wrong": 54,
+   "both_below_10000": 14,
+   "both_from_10000": 40,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 137,
+   "fires_on": 17736,
+   "q_wrong": 171,
+   "f_wrong": 278,
+   "both_wrong": 53,
+   "both_below_10000": 14,
+   "both_from_10000": 39,
+   "both_primes": 53
+  },
+  {
+   "tree_up_to": 139,
+   "fires_on": 17737,
+   "q_wrong": 170,
+   "f_wrong": 278,
+   "both_wrong": 53,
+   "both_below_10000": 14,
+   "both_from_10000": 39,
+   "both_primes": 53
+  }
+ ],
+ "whole_net": {
+  "both_wrong": 0,
+  "why": "the proved net is right on every number here, so overruling both nets with it leaves none; the last primes go because no node fires"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "weights_written_by": "lean --run lean/PrimeCompiler.lean FILE D B",
+ "trained_weights": 0,
+ "runs": [
+  {
+   "digits": 3,
+   "B": 32,
+   "nodes": 30,
+   "numbers_checked": 999,
+   "weights": 976420,
+   "mismatches": 0,
+   "primes": 168,
+   "control_one_weight_changed_mismatches": 1,
+   "control": "node 31, W2 entry for (start state, digit 9) set to 0",
+   "file_bytes": 2973732,
+   "file_sha256": "1766b00f35fccf699658faafe46e5f8de938a42fa63e945918a577e55f46b534",
+   "seconds": 0.2
+  },
+  {
+   "digits": 4,
+   "B": 100,
+   "nodes": 98,
+   "numbers_checked": 9999,
+   "weights": 27675396,
+   "mismatches": 0,
+   "primes": 1229,
+   "control_one_weight_changed_mismatches": 3,
+   "control": "node 97, W2 entry for (start state, digit 9) set to 0",
+   "file_bytes": 83451375,
+   "file_sha256": "4b1b9afd2c6e2e3c3e2a2999d6104b2469653455ab469b6b8df4f86a5f70c59b",
+   "seconds": 23.4
+  }
+ ],
+ "lean": {
+  "file": "lean/PrimeCompiler.lean",
+  "theorem": "prime_compile_correct",
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "exit": 0
+ },
+ "five_digit_size_computed_not_built": 859613685
+}

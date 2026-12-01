@@ -1,0 +1,25 @@
+{
+ "digits": 5,
+ "nodes": 315,
+ "node_range": [
+  2,
+  316
+ ],
+ "weights": 216387152,
+ "trained_weights": 0,
+ "formula_entries_equal": 216387150,
+ "checked_every_n": [
+  1,
+  19999
+ ],
+ "checked_random_n": {
+  "count": 5000,
+  "range": [
+   20000,
+   99999
+  ],
+  "seed": 0
+ },
+ "output_mismatches": 0,
+ "seconds": 180.8
+}

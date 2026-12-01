@@ -1,0 +1,21 @@
+{
+ "file": "lean/PrimeNetAll.lean",
+ "lean": "4.36.0, core only",
+ "exit": 0,
+ "errors": 0,
+ "seconds": 240,
+ "sorry_or_native_decide": 0,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "theorems": {
+  "net_correct": "every D, B with 10^D <= B*B and B <= 10^D; every 1 <= n < 10^D",
+  "net5_correct": "every 1 <= n < 100,000 (D = 5, B = 317)"
+ },
+ "definitions_copied_from_CraftedNet97": true,
+ "gate_lemmas_copied_from_CraftedNet97": true,
+ "eval_net_2_10_on_0_to_99_equals_numpy": true,
+ "bound": "the kernel proves the net written as Lean formulas; that the numpy arrays equal those formulas is the entry-by-entry comparison in `check`; the wiring is transcribed by hand and compared with numpy on net(2, 10) for n in 0..99"
+}

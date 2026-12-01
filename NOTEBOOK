@@ -1,0 +1,7 @@
+experiment: wire-test
+title: Wire test
+question: Can a proof checker write a rule into a language model's weights, and does the rule fix the mistakes two separately trained models share on "is n prime"?
+public: yes
+owner: research chat "Hardcoding neural nets in weights" (no card on record)
+declared: 2026-12-01 by Claude (Open notebook), under OA1201ON-1; scope OA1201ON-2
+sources: ssh:dell:~/agent-work/wire-test-*

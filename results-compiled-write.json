@@ -1,0 +1,89 @@
+{
+ "held_out_numbers": 11994,
+ "domain": [
+  11,
+  19999
+ ],
+ "layer": 22,
+ "gate_nodes": [
+  2,
+  3,
+  5,
+  7,
+  11,
+  13,
+  17,
+  19,
+  23,
+  29,
+  31,
+  37,
+  41,
+  43,
+  47,
+  53,
+  59,
+  61,
+  67,
+  71,
+  73,
+  79,
+  83,
+  89,
+  97,
+  101,
+  103,
+  107,
+  109,
+  113,
+  127,
+  131,
+  137,
+  139
+ ],
+ "gate_fires_on": 10588,
+ "gate_vs_arithmetic_mismatches_on_held": 0,
+ "before": {
+  "q_wrong": 1602,
+  "f_wrong": 1432,
+  "both_wrong": 1172
+ },
+ "outside_check": {
+  "q_wrong": 100,
+  "f_wrong": 175,
+  "both_wrong": 29
+ },
+ "compiled_part_wired_in": {
+  "q_wrong": 101,
+  "f_wrong": 172,
+  "both_wrong": 28
+ },
+ "compiled_part_random_place": {
+  "q_wrong": 1578,
+  "f_wrong": 1392,
+  "both_wrong": 1127
+ },
+ "earlier_method_same_run": {
+  "q_wrong": 100,
+  "f_wrong": 175,
+  "both_wrong": 29
+ },
+ "max_margin_gap_wired_vs_earlier_method": {
+  "qwen": 0.25,
+  "falcon": 0.115
+ },
+ "swap_check_held": {
+  "qwen": {
+   "to_composite": 0.9733,
+   "to_prime": 0.9533
+  },
+  "falcon": {
+   "to_composite": 0.9733,
+   "to_prime": 0.9533
+  }
+ },
+ "seconds": {
+  "qwen": 459.8,
+  "falcon": 467.2
+ }
+}

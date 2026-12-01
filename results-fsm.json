@@ -1,0 +1,36 @@
+{
+ "digits": 5,
+ "strings_checked": 100000,
+ "trained_weights": 0,
+ "rules": {
+  "divisible by 7": {
+   "states": 7,
+   "weights": 1687,
+   "mismatches": 0,
+   "true_on": 14286
+  },
+  "two equal neighboring digits": {
+   "states": 12,
+   "weights": 4092,
+   "mismatches": 0,
+   "true_on": 34390
+  },
+  "card checksum (Luhn) valid": {
+   "states": 200,
+   "weights": 820200,
+   "mismatches": 0,
+   "true_on": 10000
+  }
+ },
+ "seconds": 3.4,
+ "lean": {
+  "file": "lean/FsmNet.lean",
+  "theorem": "outF_correct: every S, delta inside S, accept weights, digit count",
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "seconds": 3,
+  "errors": 0
+ }
+}

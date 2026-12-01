@@ -1,0 +1,150 @@
+{
+ "held_out_numbers": 11994,
+ "domain": [
+  11,
+  19999
+ ],
+ "write_layer": 22,
+ "gate_nodes": 34,
+ "largest_prime": 139,
+ "gate_on_given_digits_vs_arithmetic_mismatches": 0,
+ "readout_layers_tried": [
+  1,
+  4,
+  8,
+  12,
+  16,
+  20
+ ],
+ "one_token_per_digit_share": [
+  1.0,
+  1.0
+ ],
+ "variants": {
+  "token": {
+   "qwen": {
+    "layer_chosen_on_fit_slice": 1,
+    "fit_slice_whole_number": 1.0,
+    "held_whole_number": 1.0,
+    "held_by_place_ones_first": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "numbers_misread": 0,
+    "gate_fires_on": 10588,
+    "gate_differs_from_given_digits": 0,
+    "primes_wrongly_fired_on": 0,
+    "composites_missed_through_misread": 0,
+    "wrong": 100,
+    "held_whole_number_by_layer": {
+     "1": 1.0,
+     "4": 1.0,
+     "8": 1.0,
+     "12": 0.9997,
+     "16": 0.9997,
+     "20": 0.9992
+    }
+   },
+   "falcon": {
+    "layer_chosen_on_fit_slice": 1,
+    "fit_slice_whole_number": 1.0,
+    "held_whole_number": 1.0,
+    "held_by_place_ones_first": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "numbers_misread": 0,
+    "gate_fires_on": 10588,
+    "gate_differs_from_given_digits": 0,
+    "primes_wrongly_fired_on": 0,
+    "composites_missed_through_misread": 0,
+    "wrong": 175,
+    "held_whole_number_by_layer": {
+     "1": 1.0,
+     "4": 1.0,
+     "8": 0.9997,
+     "12": 0.9994,
+     "16": 0.9997,
+     "20": 0.9999
+    }
+   },
+   "both_wrong": 29
+  },
+  "last": {
+   "qwen": {
+    "layer_chosen_on_fit_slice": 4,
+    "fit_slice_whole_number": 1.0,
+    "held_whole_number": 1.0,
+    "held_by_place_ones_first": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "numbers_misread": 0,
+    "gate_fires_on": 10588,
+    "gate_differs_from_given_digits": 0,
+    "primes_wrongly_fired_on": 0,
+    "composites_missed_through_misread": 0,
+    "wrong": 100,
+    "held_whole_number_by_layer": {
+     "1": 0.9379,
+     "4": 1.0,
+     "8": 0.9979,
+     "12": 0.9903,
+     "16": 0.9827,
+     "20": 0.9722
+    }
+   },
+   "falcon": {
+    "layer_chosen_on_fit_slice": 4,
+    "fit_slice_whole_number": 1.0,
+    "held_whole_number": 1.0,
+    "held_by_place_ones_first": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "numbers_misread": 0,
+    "gate_fires_on": 10588,
+    "gate_differs_from_given_digits": 0,
+    "primes_wrongly_fired_on": 0,
+    "composites_missed_through_misread": 0,
+    "wrong": 175,
+    "held_whole_number_by_layer": {
+     "1": 0.8571,
+     "4": 1.0,
+     "8": 0.9977,
+     "12": 0.9818,
+     "16": 0.9601,
+     "20": 0.9432
+    }
+   },
+   "both_wrong": 29
+  }
+ },
+ "before": {
+  "q_wrong": 1602,
+  "f_wrong": 1432,
+  "both_wrong": 1172
+ },
+ "outside_check": {
+  "q_wrong": 100,
+  "f_wrong": 175,
+  "both_wrong": 29
+ },
+ "given_digits_written_in": {
+  "q_wrong": 100,
+  "f_wrong": 175,
+  "both_wrong": 29
+ }
+}

@@ -1,0 +1,260 @@
+{
+ "held_out_numbers": 5994,
+ "domain": [
+  11,
+  9999
+ ],
+ "layers": {
+  "qwen": 22,
+  "falcon": 22
+ },
+ "swap_check_held": {
+  "qwen": {
+   "to_composite": 0.9633,
+   "to_prime": 0.9367
+  },
+  "falcon": {
+   "to_composite": 0.95,
+   "to_prime": 0.92
+  }
+ },
+ "before": {
+  "q_wrong": 638,
+  "f_wrong": 509,
+  "both_wrong": 402,
+  "expected_if_independent": 54.18,
+  "ratio": 7.42,
+  "both_by_class": {
+   "prime": 9,
+   "subtree_2357": 101,
+   "composite_spf_11plus": 292
+  },
+  "both_multiples_of_7": 101,
+  "q_wrong_by_class": {
+   "prime": 53,
+   "subtree_2357": 158,
+   "composite_spf_11plus": 427
+  },
+  "f_wrong_by_class": {
+   "prime": 54,
+   "subtree_2357": 117,
+   "composite_spf_11plus": 338
+  }
+ },
+ "proved_net_written_in": {
+  "q_wrong": 659,
+  "f_wrong": 526,
+  "both_wrong": 453,
+  "expected_if_independent": 57.83,
+  "ratio": 7.83,
+  "both_by_class": {
+   "prime": 1,
+   "subtree_2357": 91,
+   "composite_spf_11plus": 361
+  },
+  "both_multiples_of_7": 91,
+  "q_wrong_by_class": {
+   "prime": 58,
+   "subtree_2357": 143,
+   "composite_spf_11plus": 458
+  },
+  "f_wrong_by_class": {
+   "prime": 17,
+   "subtree_2357": 101,
+   "composite_spf_11plus": 408
+  }
+ },
+ "random_place_control": {
+  "q_wrong": 639,
+  "f_wrong": 505,
+  "both_wrong": 403,
+  "expected_if_independent": 53.84,
+  "ratio": 7.49,
+  "both_by_class": {
+   "prime": 9,
+   "subtree_2357": 100,
+   "composite_spf_11plus": 294
+  },
+  "both_multiples_of_7": 100,
+  "q_wrong_by_class": {
+   "prime": 50,
+   "subtree_2357": 157,
+   "composite_spf_11plus": 432
+  },
+  "f_wrong_by_class": {
+   "prime": 52,
+   "subtree_2357": 116,
+   "composite_spf_11plus": 337
+  }
+ },
+ "proved_output_written_in": {
+  "q_wrong": 516,
+  "f_wrong": 425,
+  "both_wrong": 362,
+  "expected_if_independent": 36.59,
+  "ratio": 9.89,
+  "both_by_class": {
+   "prime": 1,
+   "subtree_2357": 0,
+   "composite_spf_11plus": 361
+  },
+  "both_multiples_of_7": 0,
+  "q_wrong_by_class": {
+   "prime": 58,
+   "subtree_2357": 0,
+   "composite_spf_11plus": 458
+  },
+  "f_wrong_by_class": {
+   "prime": 17,
+   "subtree_2357": 0,
+   "composite_spf_11plus": 408
+  }
+ },
+ "proved_output_written_in_random_place": {
+  "q_wrong": 637,
+  "f_wrong": 503,
+  "both_wrong": 401,
+  "expected_if_independent": 53.46,
+  "ratio": 7.5,
+  "both_by_class": {
+   "prime": 9,
+   "subtree_2357": 98,
+   "composite_spf_11plus": 294
+  },
+  "both_multiples_of_7": 98,
+  "q_wrong_by_class": {
+   "prime": 50,
+   "subtree_2357": 155,
+   "composite_spf_11plus": 432
+  },
+  "f_wrong_by_class": {
+   "prime": 52,
+   "subtree_2357": 114,
+   "composite_spf_11plus": 337
+  }
+ },
+ "proved_output_written_where_it_fires": {
+  "q_wrong": 480,
+  "f_wrong": 392,
+  "both_wrong": 301,
+  "expected_if_independent": 31.39,
+  "ratio": 9.59,
+  "both_by_class": {
+   "prime": 9,
+   "subtree_2357": 0,
+   "composite_spf_11plus": 292
+  },
+  "both_multiples_of_7": 0,
+  "q_wrong_by_class": {
+   "prime": 53,
+   "subtree_2357": 0,
+   "composite_spf_11plus": 427
+  },
+  "f_wrong_by_class": {
+   "prime": 54,
+   "subtree_2357": 0,
+   "composite_spf_11plus": 338
+  }
+ },
+ "proved_net_as_outside_check": {
+  "q_wrong": 480,
+  "f_wrong": 392,
+  "both_wrong": 301,
+  "expected_if_independent": 31.39,
+  "ratio": 9.59,
+  "both_by_class": {
+   "prime": 9,
+   "subtree_2357": 0,
+   "composite_spf_11plus": 292
+  },
+  "both_multiples_of_7": 0,
+  "q_wrong_by_class": {
+   "prime": 53,
+   "subtree_2357": 0,
+   "composite_spf_11plus": 427
+  },
+  "f_wrong_by_class": {
+   "prime": 54,
+   "subtree_2357": 0,
+   "composite_spf_11plus": 338
+  }
+ },
+ "qwen_moves": {
+  "fixed": 62,
+  "broken": 83,
+  "broken_by_class": {
+   "prime": 34,
+   "subtree_2357": 6,
+   "composite_spf_11plus": 43
+  },
+  "broken_examples": [
+   19,
+   23,
+   37,
+   41,
+   49,
+   53,
+   67,
+   71,
+   79,
+   97,
+   103,
+   109
+  ],
+  "fixed_examples": [
+   543,
+   753,
+   1147,
+   1247,
+   1403,
+   1477,
+   1527,
+   1547,
+   1561,
+   1591,
+   1685,
+   1829
+  ]
+ },
+ "falcon_moves": {
+  "fixed": 63,
+  "broken": 80,
+  "broken_by_class": {
+   "prime": 0,
+   "subtree_2357": 7,
+   "composite_spf_11plus": 73
+  },
+  "broken_examples": [
+   49,
+   121,
+   169,
+   289,
+   343,
+   361,
+   529,
+   1681,
+   1849,
+   1961,
+   2401,
+   3403
+  ],
+  "fixed_examples": [
+   413,
+   542,
+   1411,
+   1981,
+   1983,
+   2077,
+   2093,
+   2429,
+   2737,
+   2779,
+   3199,
+   3227
+  ]
+ },
+ "before_agrees_with_20k_record": {
+  "qwen": 0.9987,
+  "falcon": 0.9988
+ }
+}

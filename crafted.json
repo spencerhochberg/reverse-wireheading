@@ -1,0 +1,24 @@
+{
+ "inputs_checked": 10000,
+ "mismatches": 0,
+ "weights": 2189,
+ "trained_weights": 0,
+ "interchange_on_known_wires": {
+  "2": {
+   "swap_true_wire": 1.0,
+   "swap_wrong_wire_D3": 0.7094
+  },
+  "3": {
+   "swap_true_wire": 1.0,
+   "swap_wrong_wire_D5": 0.7886
+  },
+  "5": {
+   "swap_true_wire": 1.0,
+   "swap_wrong_wire_D7": 0.8508
+  },
+  "7": {
+   "swap_true_wire": 1.0,
+   "swap_wrong_wire_D2": 0.7418
+  }
+ }
+}

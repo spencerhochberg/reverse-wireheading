@@ -1,0 +1,57 @@
+{
+ "pairs_per_direction": 300,
+ "same_pairs_in_both_nets": true,
+ "nets": {
+  "qwen": {
+   "to_composite": 0.9733,
+   "to_prime": 0.9533,
+   "to_composite_fails": 8,
+   "to_composite_fails_with_source_divisible_by_7_only": 8,
+   "to_composite_pairs_with_source_divisible_by_7_only": 11,
+   "to_prime_fails": 14,
+   "to_prime_failing_targets": [
+    4802,
+    5488,
+    8232,
+    11907,
+    13122,
+    14336,
+    14406,
+    18522
+   ],
+   "to_prime_failing_targets_fail_every_time": true,
+   "to_prime_distinct_targets": 165,
+   "rerun_max_margin_gap_vs_landed_run": {
+    "margin_compiled_gate": 0.0,
+    "margin_before": 0.0
+   }
+  },
+  "falcon": {
+   "to_composite": 0.9733,
+   "to_prime": 0.9533,
+   "to_composite_fails": 8,
+   "to_composite_fails_with_source_divisible_by_7_only": 8,
+   "to_composite_pairs_with_source_divisible_by_7_only": 11,
+   "to_prime_fails": 14,
+   "to_prime_failing_targets": [
+    4802,
+    5488,
+    8232,
+    11907,
+    13122,
+    14336,
+    14406,
+    18522
+   ],
+   "to_prime_failing_targets_fail_every_time": true,
+   "to_prime_distinct_targets": 165,
+   "rerun_max_margin_gap_vs_landed_run": {
+    "margin_compiled_gate": 0.0,
+    "margin_before": 0.0
+   }
+  }
+ },
+ "pairs_where_the_two_nets_answer_differently": 0,
+ "held_numbers_where_the_nets_own_margins_differ": 11980,
+ "held_numbers": 11994
+}

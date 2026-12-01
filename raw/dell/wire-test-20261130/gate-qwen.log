@@ -1,0 +1,36 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<02:08,  2.63it/s]Loading weights:   1%|          | 2/339 [00:00<01:53,  2.98it/s]Loading weights:   3%|▎         | 10/339 [00:00<00:17, 18.31it/s]Loading weights:   6%|▋         | 22/339 [00:00<00:07, 40.49it/s]Loading weights:   9%|▉         | 30/339 [00:00<00:06, 49.21it/s]Loading weights:  15%|█▍        | 50/339 [00:01<00:03, 87.13it/s]Loading weights:  18%|█▊        | 62/339 [00:01<00:02, 92.94it/s]Loading weights:  22%|██▏       | 74/339 [00:01<00:02, 97.56it/s]Loading weights:  26%|██▌       | 88/339 [00:01<00:02, 106.32it/s]Loading weights:  30%|███       | 102/339 [00:01<00:02, 109.23it/s]Loading weights:  37%|███▋      | 124/339 [00:01<00:01, 135.65it/s]Loading weights:  41%|████      | 139/339 [00:01<00:01, 123.02it/s]Loading weights:  45%|████▍     | 152/339 [00:01<00:01, 119.69it/s]Loading weights:  51%|█████     | 172/339 [00:02<00:01, 140.15it/s]Loading weights:  55%|█████▌    | 187/339 [00:02<00:01, 139.68it/s]Loading weights:  61%|██████    | 207/339 [00:02<00:00, 151.69it/s]Loading weights:  66%|██████▌   | 223/339 [00:02<00:00, 145.63it/s]Loading weights:  72%|███████▏  | 244/339 [00:02<00:00, 145.38it/s]Loading weights:  76%|███████▋  | 259/339 [00:02<00:00, 140.64it/s]Loading weights:  81%|████████▏ | 276/339 [00:02<00:00, 147.20it/s]Loading weights:  86%|████████▌ | 291/339 [00:02<00:00, 140.43it/s]Loading weights:  90%|█████████ | 306/339 [00:02<00:00, 136.87it/s]Loading weights:  94%|█████████▍| 320/339 [00:03<00:00, 125.65it/s]Loading weights:  98%|█████████▊| 333/339 [00:03<00:00, 123.39it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 105.23it/s]
+caching batch 0 of 312 0.5
+caching batch 50 of 312 14.6
+caching batch 100 of 312 31.8
+caching batch 150 of 312 46.2
+caching batch 200 of 312 64.4
+caching batch 250 of 312 79.4
+caching batch 300 of 312 97.1
+cached torch.Size([19989, 3584]) 100.8
+place learned 0.1845 0.0911 203.2
+card memory MiB: in use 15188 reserved 16292 cap 0.61
+every-number passes done 324.9
+gated batch 0 of 249 326.1
+gated batch 25 of 249 332.0
+gated batch 50 of 249 340.6
+gated batch 75 of 249 346.6
+gated batch 100 of 249 352.5
+gated batch 125 of 249 358.4
+gated batch 150 of 249 364.3
+gated batch 175 of 249 370.2
+gated batch 200 of 249 379.0
+gated batch 225 of 249 385.3
+gated batch 0 of 249 391.2
+gated batch 25 of 249 397.0
+gated batch 50 of 249 402.9
+gated batch 75 of 249 409.0
+gated batch 100 of 249 415.4
+gated batch 125 of 249 424.5
+gated batch 150 of 249 431.1
+gated batch 175 of 249 437.5
+gated batch 200 of 249 444.0
+gated batch 225 of 249 450.4
+compiled gate written 34 nodes, fires on 10588 456.6
+swap check {'to_composite': 0.9733, 'to_prime': 0.9533}
+done 459.8

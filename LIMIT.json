@@ -1,0 +1,47 @@
+{
+ "schema": "shannon-limit.card.v2",
+ "revision": 3,
+ "created": "2026-11-30T04:02:07Z",
+ "tier": "real",
+ "task": "Wire-level test: does a learned net carry the tree's nodes as wires, on a small subtree",
+ "where_we_are": "Before this run the tree and the nets met only at the answer, one bit per question (OUTSIDE-VIEW.md: 'joined the two at the answers ... and not at the wires'; 'Nobody has run it on his tree'). Measured 2026-11-29 on the Dell: Qwen2.5-7B answers 'is n prime' on 11..2000 at 98.0%. 2026-12-01: FINDINGS rows 1 to 6 hold on both nets; the compiled tree wired in one pass leaves 101 / 172 / 28 wrong of 11,994; the readout at layer 4 reads 100%. Swap check verified pair by pair (both nets fail the same 22 of 600); automatic offsite push live.",
+ "limit": "A table with one row per tree node and one column per learned net: where the node's wire is (layer, position, subspace) and its interchange accuracy on held-out inputs, equal to that net's own accuracy on the node; the crafted net (the tree in hand-set weights, proved equal to the tree in Lean) splices into each learned net at those wires and the answers do not change; where a net is wrong the table names the node that broke. Every row checked by something that is not a model. Revision 2026-12-01 (his priority, relayed by the coordinator): every FINDINGS row at Holds on both nets with a check that is not a model's judgment; the Falcon swap check closed; every result file off the house machines within 5 minutes of being written; the paper and the page carry the final table.",
+ "bound": "mathematics and measurement: interchange accuracy cannot exceed 100% and cannot be claimed past the net's own accuracy; exhaustive enumeration of the crafted net; held-out numbers; a random-subspace control",
+ "bound_source": "measurement",
+ "step_now": "One subtree (divisible by 2, 3, 5, 7), one net (Qwen2.5-7B), one position (the last token), five layers: build the crafted net and check it on all 10,000 inputs; read each node with a linear probe at every layer; swap each node between numbers inside the net (interchange) and score against the tree's counterfactual on held-out numbers, with full-swap, one-direction and random-subspace controls.",
+ "why_short": "One net, one token position, four of the tree's nodes, an 8-dimension subspace learned by gradient (which can find a lever the net does not normally use: at layers 14 and 18 the learned swap works while swapping the whole state does not). Crafted net checked by enumeration, not yet by Lean. No splice of the crafted net into the learned one. No second net (Falcon).",
+ "reaches_limit": false,
+ "moves": [],
+ "gap": "Rows filled: 4 nodes x 1 net of (primes up to 43) x 2 nets. Best interchange at layer 22, held-out numbers, a/b = make composite / make prime: D2 100%/97%, D3 99%/75%, D5 99%/79%, D7 87%/77%; random subspace 0%/0-12%. The make-prime direction for 3, 5, 7 is 21 to 25 points short of the net's own 98%.",
+ "variables": [
+  "token position (digits vs last token)",
+  "layer",
+  "subspace size",
+  "which net",
+  "which subtree",
+  "how the subspace is found"
+ ],
+ "bottlenecks": [
+  "the learned-subspace method can report a wire that is only a lever: needs the splice test or a second method to tell them apart",
+  "Dell GPU shared with another job (29 of 32 GiB used during the run)"
+ ],
+ "backward_plan": [
+  "full table, both nets, every node, splice holds",
+  "Lean proof that the crafted net equals the tree",
+  "splice the crafted net's wires into the learned net",
+  "same test at the digit positions and on Falcon",
+  "this run: four nodes, one net, one position"
+ ],
+ "stop_rule": "Stop this step when each of the four nodes has a held-out interchange number with its random control at every tested layer and ten example pairs have been checked by hand. Stop the whole line when a node's interchange accuracy is within 2 points of the net's own accuracy, or three methods agree it is not there.",
+ "seen_by": "Spencer, Garden record page",
+ "form": "The net as a column of 28 layers per node: where the node becomes readable, and where swapping it changes the answer, drawn from the run's own numbers.",
+ "form_level": "still",
+ "form_bound": "A record of one measurement run; the live form (swap a node and watch the net's answer change) needs the 7B model served to the page, which the Garden page route does not do (publish_page check 4: every asset local, 24 MiB)",
+ "left": [
+  {
+   "what": "swap check with a different random draw per net (does the agreement hold beyond these 600 pairs); carry a layer-4 readout forward to the layer-22 write in one pass; the paper edition carrying the final table (its owner's lane); compile rules with growing memory; a smaller compiled prime net; a proved exporter and float run; a proved reading of the net's digits",
+   "kind": "agent-work"
+  }
+ ],
+ "read_before": 12
+}
