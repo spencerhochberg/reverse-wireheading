@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/yo-dawg.jpg" alt="Yo dawg, I heard you like proofs, so we put Lean in your LLM so you can prove while you prompt." width="520"></p>
 
+<p align="center"><sub><i>Strictly: Lean proved the rule once, before any prompt. The model then runs that proved rule inside every forward pass.</i></sub></p>
+
 # Reverse Wireheading
 
 ### Wiring a proved rule inside a language model
