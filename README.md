@@ -77,3 +77,9 @@ Spencer Hochberg, 2026-12-01 (dictated; filler "like" dropped).
 - [`notes/RECORD.md`](notes/RECORD.md): the full lab record, every run in order.
 
 Measured on one machine: Qwen/Qwen2.5-7B and tiiuae/Falcon3-7B-Base, layer 22, last position, one learned 32-dimension place per model, one seed, numbers 11 to 19,999. The checks that are not a model's judgment are the Lean kernel, the count against trial division and the random-place control.
+
+## Credits
+
+Footage and music
+
+Promotional photograph for Gridiron Gang (2006), photographer not named, Xzibit, pictured: Xzibit, promotional photograph for Gridiron Gang (2006), as the Yo Dawg image macro. The photo under the meme at the top of the page; caption text by Spencer Hochberg. https://knowyourmeme.com/memes/xzibit-yo-dawg
