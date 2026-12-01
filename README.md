@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/yo-dawg.jpg" alt="Yo dawg, I heard you like proofs, so we put Lean in your LLM so you can prove while you prompt." width="520"></p>
+
 # Reverse Wireheading
 
 ### Wiring a proved rule inside a language model
